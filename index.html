@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart Affiliate Link Generator - Social Media Optimized</title>
+    <meta name="description" content="Free Flipkart Affiliate Link Generator - Create optimized affiliate links for Instagram, YouTube, TikTok, Twitter. Boost your social media earnings!">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Flipkart Affiliate Link Generator",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any",
+        "description": "Free tool to create and manage Flipkart affiliate links optimized for social media platforms",
+        "url": "https://socialmediafreetools.com/flipkart-affiliate-generator",
+        "author": {
+            "@type": "Organization",
+            "name": "SocialMediaFreeTools.com"
+        },
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "featureList": [
+            "Flipkart affiliate links",
+            "Instagram optimization", 
+            "YouTube description formatting",
+            "TikTok bio management",
+            "Twitter thread optimization",
+            "Platform-specific templates"
+        ],
+        "softwareVersion": "1.0"
+    }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="tool-header">
+            <h1>🚀 Flipkart Affiliate Link Generator</h1>
+            <p class="subtitle">Create optimized Flipkart affiliate links for social media</p>
+            <div class="brand">by SocialMediaFreeTools.com</div>
+        </header>
+
+        <!-- Platform Selector -->
+        <div class="platform-selector">
+            <div class="platform-buttons">
+                <button class="platform-btn active" data-platform="all">🌐 All Platforms</button>
+                <button class="platform-btn" data-platform="instagram">📷 Instagram</button>
+                <button class="platform-btn" data-platform="youtube">📺 YouTube</button>
+                <button class="platform-btn" data-platform="twitter">🐦 Twitter</button>
+                <button class="platform-btn" data-platform="tiktok">🎵 TikTok</button>
+            </div>
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-section">
+            <div class="input-group">
+                <label for="flipkartUrl">🔗 Flipkart Product URL</label>
+                <input type="url" id="flipkartUrl" placeholder="https://flipkart.com/product/p/ITEM_ID" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="trackingId">🏷️ Your Affiliate ID</label>
+                <input type="text" id="trackingId" placeholder="your_affiliate_id" required>
+                <small>Get this from Flipkart Affiliate dashboard (affid)</small>
+            </div>
+
+            <div class="input-group">
+                <label for="productName">📦 Product Name (Optional)</label>
+                <input type="text" id="productName" placeholder="e.g., Smartphone, Headphones">
+            </div>
+
+            <button id="generateBtn" class="generate-btn">🎯 Generate Affiliate Links</button>
+            <button id="resetBtn" class="reset-btn" onclick="resetTool()" style="display: none;">🔄 Create New Link</button>
+        </div>
+
+        <!-- Results Section -->
+        <div class="results-section" id="results" style="display: none;">
+            <h3>✨ Your Flipkart Affiliate Links</h3>
+            <div class="platform-results" id="platformResults">
+                <!-- Results will appear here -->
+            </div>
+        </div>
+
+        <!-- How to Use Section -->
+        <div class="how-to-use-section">
+            <h3>📖 How to Use This Tool</h3>
+            <div class="steps">
+                <div class="step">1. Paste Flipkart product URL</div>
+                <div class="step">2. Enter your Flipkart affiliate ID</div>
+                <div class="step">3. Select social media platform</div>
+                <div class="step">4. Copy generated link/content</div>
+            </div>
+        </div>
+
+        <!-- FAQs Section -->
+        <div class="faqs-section">
+            <h3>❓ Frequently Asked Questions</h3>
+            <div class="faq">
+                <div class="faq-item">
+                    <strong>Q: How to get Flipkart affiliate ID?</strong>
+                    <p>A: Sign up for Flipkart Affiliate Program and get your affiliate ID (affid) from dashboard.</p>
+                </div>
+                <div class="faq-item">
+                    <strong>Q: Is this tool free?</strong>
+                    <p>A: Yes, 100% free with no hidden costs.</p>
+                </div>
+                <div class="faq-item">
+                    <strong>Q: Do you store my data?</strong>
+                    <p>A: No, everything works in your browser privately.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
